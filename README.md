@@ -9,7 +9,7 @@
 
 ## 📌 About Me
 **A passionate CS Student from Bangladesh
-- 🔭 **I’m currently working on : System Design Project
+- 🔭 **I’m currently working on : Database Design Project
 - 🌱 **I’m currently learning : Data Structure & Algorithm
 - 🤔 **I’m looking for help with : CP
 - 💬 **Ask me about : Tech
