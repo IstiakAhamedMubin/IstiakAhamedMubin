@@ -1,11 +1,12 @@
-
 <!-- =============== HEADER =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Istiak%20Ahamed&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CSE%20Student%20%7C%20Aspiring%20Software%20Engineer&descSize=16&descAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:161B3D,100:6C63FF&text=Istiak%20Ahamed&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=CSE%20Student%20%7C%20Aspiring%20Software%20Engineer&descSize=17&descColor=C9D1FF&descAlignY=65" width="100%" />
 
-<img src="https://komarev.com/ghpvc/?username=IstiakAhamedMubin&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=IstiakAhamedMubin&label=PROFILE%20VIEWS&color=6C63FF&style=flat-square" alt="Profile Views" />
+</p>
 
 </div>
 
