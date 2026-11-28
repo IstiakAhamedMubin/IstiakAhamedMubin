@@ -1,99 +1,174 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Istiak%20Ahamed&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Student&descSize=18&descAlignY=55&textBg=false"/>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=IstiakAhamedMubin">
-  </a>
-</p>
+<!-- =============== HEADER =============== -->
 
-<img src="https://i.pinimg.com/originals/62/12/48/6212485181ca055f760855d98d3ee4bc.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-**A passionate CS Student from Bangladesh
-- 🔭 **I’m currently working on : Database Design Project
-- 🌱 **I’m currently learning : Data Structure & Algorithm
-- 🤔 **I’m looking for help with : CP
-- 💬 **Ask me about : Tech
-- 📫 **How to reach me : 2024100000273@seu.edu.bd
-- 😄 **Pronouns : Istiak Ahamed
-- ⚡ **Fun fact : I think I am lazy
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/istiak.ahmedmubin.9)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/istiak_mubin_ig)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:2024100000273@seu.edu.bd) 
-
-## 🧠 My Focus Areas
-
-- Data Structure & Algorithm
-- Web Development
-- Software Development
-- AI & Machine Learning 
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/IstiakAhamedMubin">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=IstiakAhamedMubin&cache_seconds=7200&layout=compact&theme=monokai&border_radius=10" alt="IstiakAhamedMubin's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=IstiakAhamedMubin&theme=monokai&hide_border=true&cache_seconds=86400" alt="IstiakAhamedMubin's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=IstiakAhamedMubin&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Istiak Ahamed's GitHub Trophies" />
-</p>
 <div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Istiak%20Ahamed&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CSE%20Student%20%7C%20Aspiring%20Software%20Engineer&descSize=16&descAlignY=55" width="100%" />
+
+<img src="https://komarev.com/ghpvc/?username=IstiakAhamedMubin&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
+
 </div>
 
+<!-- =============== ABOUT ME =============== -->
+
+## 👨‍💻 About Me
+
+I'm a Computer Science and Engineering student at **Southeast University, Bangladesh**, passionate about problem-solving, programming, and software development.
+
+- 🎓 B.Sc. in Computer Science & Engineering
+- 🔭 Currently working on a Database Design Project
+- 🌱 Learning Data Structures & Algorithms
+- 💡 Practicing Competitive Programming
+- 💻 Exploring Web Development and Software Engineering
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🎯 Focused on continuous learning and becoming a better problem solver
+
+<!-- =============== FOCUS AREAS =============== -->
+
+## 🧠 Areas of Interest
+
+<div align="center">
+
+  <p>
+    <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Competitive%20Programming-6A5ACD?style=for-the-badge" />
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Software%20Development-2E8B57?style=for-the-badge" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Web%20Development-E34F26?style=for-the-badge" />
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Database%20Design-4479A1?style=for-the-badge" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/AI%20%26%20ML-8A2BE2?style=for-the-badge" />
+  </p>
+
+</div>
+
+## 🎯 Current Focus
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+**💻 Problem Solving**
+
+- Data Structures & Algorithms
+- Competitive Programming
+- Algorithmic Thinking
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Software Engineering**
+
+- Software Development
+- Web Development
+- Database Design
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+**🤖 Exploring**
+
+Artificial Intelligence & Machine Learning
+
+</td>
+</tr>
+</table>
+
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/IstiakAhamedMubin">
+    <img src="https://skillicons.dev/icons?i=github" width="38" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/istiak.ahmedmubin.9">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="38" alt="Facebook" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/istiak_mubin_ig">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:2024100000273@seu.edu.bd">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Feel free to connect with me for collaboration, programming, and technology discussions.</sub>
+</p>
+
+<!-- =============== TOP LANGUAGES =============== -->
+
+## 💻 Most Used Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IstiakAhamedMubin&layout=compact&langs_count=8&theme=github_dark&hide_border=true&size_weight=0.5&count_weight=0.5" alt="Most Used Languages" />
+
+</div>
+
+<!-- =============== CONTRIBUTION GRAPH =============== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<a href="https://github.com/IstiakAhamedMubin">
+
+<img src="https://github-act-graph.rodriaum.com/graph?username=IstiakAhamedMubin&theme=github-compact" width="100%" alt="GitHub Contribution Activity Graph" />
+
+</a>
+
+</div>
+
+<!-- =============== SKILLS =============== -->
 
 ## 🛠️ Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
-
-</p>
-
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-
-</p>
 
 <p align="center">
-  <a href="https://github.com/IstiakAhamedMubin">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=IstiakAhamedMubin&langs_count=8&layout=compact&theme=monokai&border_radius=10" alt="Top Languages" />
-  </a>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
 </p>
 
-![Top language](https://stats.pphat.top/languages?username=IstiakAhamedMubin)
-<br/>
+<h3 align="center">Web Technologies</h3>
 
-## 🔗 Connect with Me
 <p align="center">
-  <a href="https://wa.me/1701636026">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:2024100000273@seu.edu.bd">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-</picture>
+<h3 align="center">Database</h3>
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=oracle" />
+</p>
+
+<h3 align="center">Tools & IDEs</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
+
+<!-- =============== FOOTER =============== -->
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
-</div>
 
+### 💡 Code. Solve. Build. Repeat.
+
+*Always learning. Always improving.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,29&height=100&section=footer" width="100%" />
+
+</div>
