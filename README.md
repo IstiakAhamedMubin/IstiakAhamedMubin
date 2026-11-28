@@ -23,7 +23,7 @@ I'm a Computer Science and Engineering student at **Southeast University, Bangla
 - 🤖 Interested in Artificial Intelligence and Machine Learning
 - 🎯 Focused on continuous learning and becoming a better problem solver
 
-<!-- =============== FOCUS AREAS =============== -->
+<!-- =============== AREAS OF INTEREST =============== -->
 
 ## 🧠 Areas of Interest
 
@@ -48,6 +48,8 @@ I'm a Computer Science and Engineering student at **Southeast University, Bangla
   </p>
 
 </div>
+
+<!-- =============== CURRENT FOCUS =============== -->
 
 ## 🎯 Current Focus
 
@@ -83,6 +85,7 @@ Artificial Intelligence & Machine Learning
 </tr>
 </table>
 
+<!-- =============== CONNECT =============== -->
 
 ## 🤝 Let's Connect
 
@@ -108,6 +111,18 @@ Artificial Intelligence & Machine Learning
   <sub>Feel free to connect with me for collaboration, programming, and technology discussions.</sub>
 </p>
 
+<!-- =============== GITHUB STATISTICS =============== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=IstiakAhamedMubin&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=IstiakAhamedMubin&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
 <!-- =============== TOP LANGUAGES =============== -->
 
 ## 💻 Most Used Languages
@@ -132,7 +147,7 @@ Artificial Intelligence & Machine Learning
 
 </div>
 
-<!-- =============== SKILLS =============== -->
+<!-- =============== LANGUAGES & TOOLS =============== -->
 
 ## 🛠️ Languages & Tools
 
@@ -145,14 +160,13 @@ Artificial Intelligence & Machine Learning
 <h3 align="center">Web Technologies</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript" />
+<img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
 <h3 align="center">Database</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://skillicons.dev/icons?i=oracle" />
+<img src="https://skillicons.dev/icons?i=mysql,oracle" />
 </p>
 
 <h3 align="center">Tools & IDEs</h3>
